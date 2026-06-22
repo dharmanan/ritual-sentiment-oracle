@@ -16,10 +16,10 @@
     "validate": "npm run compile && npm run test:unit -- --no-compile && npm run check:helper"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-ethers": "^4.0.9",
-    "@nomicfoundation/hardhat-network-helpers": "^3.0.6",
-    "@nomicfoundation/hardhat-node-test-runner": "^3.0.14",
-    "ethers": "^6.16.0",
+    "@nomicfoundation/hardhat-ethers": "^4.0.13",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.10",
+    "@nomicfoundation/hardhat-node-test-runner": "^3.0.17",
+    "ethers": "^6.17.0",
     "hardhat": "^3.4.1"
   },
   "overrides": {
@@ -27,6 +27,6 @@
     "@actions/http-client": "^4.0.1"
   },
   "dependencies": {
-    "dotenv": "^16.4.5"
+    "dotenv": "^17.4.2"
   }
 }
